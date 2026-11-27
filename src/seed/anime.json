@@ -1,0 +1,159 @@
+[
+  {
+    "title": "Code Geass: Hangyaku no Lelouch",
+    "synopsis": "Pangeran buangan Lelouch mendapatkan kekuatan Geass dan memimpin pemberontakan melawan Kekaisaran Britannia.",
+    "genres": ["Action", "Drama", "Mecha", "Sci-Fi", "Super Power"],
+    "source": ["Original"],
+    "episodes": 25,
+    "status": "finished",
+    "releaseYear": 2006,
+    "studio": "Sunrise"
+  },
+  {
+    "title": "Code Geass: Hangyaku no Lelouch R2",
+    "synopsis": "Lelouch melanjutkan perjuangannya melawan Britannia setelah insiden Black Rebellion.",
+    "genres": ["Action", "Drama", "Mecha", "Sci-Fi", "Super Power"],
+    "source": ["Original"],
+    "episodes": 25,
+    "status": "finished",
+    "releaseYear": 2008,
+    "studio": "Sunrise"
+  },
+  {
+    "title": "Death Note",
+    "synopsis": "Siswa jenius menemukan buku catatan yang bisa membunuh siapa pun yang namanya ditulis di dalamnya.",
+    "genres": ["Mystery", "Psychological", "Supernatural", "Thriller"],
+    "source": ["Manga"],
+    "episodes": 37,
+    "status": "finished",
+    "releaseYear": 2006,
+    "studio": "Madhouse"
+  },
+  {
+    "title": "Gintama",
+    "synopsis": "Samurai perak dan teman-temannya menjalani kehidupan absurd di Edo yang telah dikuasai alien.",
+    "genres": ["Action", "Comedy", "Sci-Fi", "Shounen"],
+    "source": ["Manga"],
+    "episodes": 201,
+    "status": "finished",
+    "releaseYear": 2006,
+    "studio": "Sunrise"
+  },
+  {
+    "title": "Great Teacher Onizuka",
+    "synopsis": "Mantan gank motor menjadi guru dan menghadapi kelas bermasalah dengan cara yang tidak konvensional.",
+    "genres": ["Comedy", "Drama", "School", "Slice of Life"],
+    "source": ["Manga"],
+    "episodes": 43,
+    "status": "finished",
+    "releaseYear": 1999,
+    "studio": "Pierrot"
+  },
+  {
+    "title": "Ansatsu Kyoushitsu 2nd Season",
+    "synopsis": "Kelas 3-E melanjutkan misi membunuh guru alien mereka sebelum bumi hancur.",
+    "genres": ["Action", "Comedy", "School", "Shounen"],
+    "source": ["Manga"],
+    "episodes": 25,
+    "status": "finished",
+    "releaseYear": 2016,
+    "studio": "Lerche"
+  },
+  {
+    "title": "Azumanga Daiou The Animation",
+    "synopsis": "Keseharian lucu para siswi SMA dan guru mereka yang penuh tingkah absurd.",
+    "genres": ["Comedy", "School", "Slice of Life"],
+    "source": ["Manga"],
+    "episodes": 26,
+    "status": "finished",
+    "releaseYear": 2002,
+    "studio": "J.C.Staff"
+  },
+  {
+    "title": "Bocchi the Rock!",
+    "synopsis": "Gadis pemalu yang hobi gitar bergabung dengan band untuk mengatasi kecemasan sosialnya.",
+    "genres": ["Comedy", "Music", "Slice of Life"],
+    "source": ["Manga"],
+    "episodes": 12,
+    "status": "finished",
+    "releaseYear": 2022,
+    "studio": "CloverWorks"
+  },
+  {
+    "title": "Boku dake ga Inai Machi",
+    "synopsis": "Pria yang bisa kembali ke masa lalu berusaha mencegah pembunuhan yang terjadi di kampung halamannya.",
+    "genres": ["Drama", "Mystery", "Psychological", "Supernatural", "Thriller"],
+    "source": ["Manga"],
+    "episodes": 12,
+    "status": "finished",
+    "releaseYear": 2016,
+    "studio": "A-1 Pictures"
+  },
+  {
+    "title": "Chainsaw Man",
+    "synopsis": "Pemuda miskin bergabung dengan pemburu iblis setelah bersatu dengan iblis gergaji.",
+    "genres": ["Action", "Comedy", "Horror", "Supernatural", "Shounen"],
+    "source": ["Manga"],
+    "episodes": 12,
+    "status": "finished",
+    "releaseYear": 2022,
+    "studio": "MAPPA"
+  },
+  {
+    "title": "Chuunibyou demo Koi ga Shitai! Movie: Take On Me",
+    "synopsis": "Rikka dan Yuuta berpetualang untuk memperbaiki hubungan mereka dan menghadapi perasaan masing-masing.",
+    "genres": ["Comedy", "Drama", "Romance", "School"],
+    "source": ["Original"],
+    "episodes": 1,
+    "status": "finished",
+    "releaseYear": 2018,
+    "studio": "Kyoto Animation"
+  },
+  {
+    "title": "Dororo",
+    "synopsis": "Anak tanpa tubuh berburu iblis untuk merebut kembali anggota tubuhnya, ditemani seorang anak bernama Dororo.",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Historical",
+      "Samurai",
+      "Supernatural",
+      "Shounen"
+    ],
+    "source": ["Manga"],
+    "episodes": 24,
+    "status": "finished",
+    "releaseYear": 2019,
+    "studio": "MAPPA"
+  },
+  {
+    "title": "Dungeon Meshi",
+    "synopsis": "Party petualang memasak monster di dungeon untuk menyelamatkan anggota mereka yang ditelan naga.",
+    "genres": ["Adventure", "Comedy", "Fantasy"],
+    "source": ["Manga"],
+    "episodes": 24,
+    "status": "finished",
+    "releaseYear": 2024,
+    "studio": "Trigger"
+  },
+  {
+    "title": "Evangelion Movie 1: Jo",
+    "synopsis": "Remake film dari serial Evangelion: Shinji dipaksa mengemudikan EVA untuk melawan para Angels.",
+    "genres": ["Action", "Drama", "Mecha", "Psychological", "Sci-Fi"],
+    "source": ["Original"],
+    "episodes": 1,
+    "status": "finished",
+    "releaseYear": 2007,
+    "studio": "Khara"
+  },
+  {
+    "title": "Evangelion Movie 2: Ha",
+    "synopsis": "Shinji dan para pilot EVA menghadapi Angels baru saat hubungan dan konflik di antara mereka semakin rumit.",
+    "genres": ["Action", "Drama", "Mecha", "Psychological", "Sci-Fi"],
+    "source": ["Original"],
+    "episodes": 1,
+    "status": "finished",
+    "releaseYear": 2009,
+    "studio": "Khara"
+  }
+]
