@@ -84,7 +84,7 @@ JWT_EXPIRES_IN=1d
 ### 4. Isi data awal (seed) dan buat akun admin
 
 ```bash
-ADMIN_EMAIL=admin@contoh.com ADMIN_PASSWORD=GantiPasswordIni123 node src/seed/seed.js
+ADMIN_EMAIL=admin@example.com ADMIN_PASSWORD=passwordadmin123 node src/seed/seed.js
 ```
 
 Seed menambahkan 15 anime (judul yang sudah ada dilewati) dan membuat satu akun admin bila `ADMIN_EMAIL` dan `ADMIN_PASSWORD` diisi. Aman dijalankan berulang kali.
