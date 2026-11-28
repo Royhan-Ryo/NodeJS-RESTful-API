@@ -1,0 +1,391 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "Anime API",
+    "collectionId": "cc2feca8-4c3f-437e-833e-8f6931b026d9",
+    "dateExported": "2026-11-28T05:56:59.391Z",
+    "version": "1.4",
+    "folders": [
+        {
+            "_id": "9d68170e-afcf-45d1-b314-1c7b87ac2533",
+            "name": "Auth",
+            "containerId": "",
+            "created": "2026-11-28T05:54:07.606Z",
+            "sortNum": 10000
+        },
+        {
+            "_id": "36504ccb-8246-466d-8e26-5cce66d832f4",
+            "name": "Anime",
+            "containerId": "",
+            "created": "2026-11-28T05:54:07.607Z",
+            "sortNum": 20000
+        },
+        {
+            "_id": "3884db6b-d4d7-44c2-8f39-1d8e8cfa1cf7",
+            "name": "Error Case",
+            "containerId": "",
+            "created": "2026-11-28T05:54:07.608Z",
+            "sortNum": 30000
+        }
+    ],
+    "requests": [
+        {
+            "_id": "5763b456-76c8-4077-8976-98cc6f20525c",
+            "colId": "cc2feca8-4c3f-437e-833e-8f6931b026d9",
+            "containerId": "9d68170e-afcf-45d1-b314-1c7b87ac2533",
+            "name": "Register",
+            "url": "{{baseUrl}}/api/auth/register",
+            "method": "POST",
+            "sortNum": 10000,
+            "created": "2026-11-28T05:54:07.606Z",
+            "modified": "2026-11-28T05:54:07.606Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"username\": \"budi\",",
+                    "  \"email\": \"budi@example.com\",",
+                    "  \"password\": \"password123\"",
+                    "}"
+                ]
+            }
+        },
+        {
+            "_id": "ed3f6e55-5165-48c1-a436-18b0f28b27cc",
+            "colId": "cc2feca8-4c3f-437e-833e-8f6931b026d9",
+            "containerId": "9d68170e-afcf-45d1-b314-1c7b87ac2533",
+            "name": "Login (user)",
+            "url": "{{baseUrl}}/api/auth/login",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-11-28T05:54:07.607Z",
+            "modified": "2026-11-28T05:54:07.607Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"email\": \"budi@example.com\",",
+                    "  \"password\": \"password123\"",
+                    "}"
+                ]
+            }
+        },
+        {
+            "_id": "3359456f-622c-4391-aed2-f2c8a7a8a127",
+            "colId": "cc2feca8-4c3f-437e-833e-8f6931b026d9",
+            "containerId": "9d68170e-afcf-45d1-b314-1c7b87ac2533",
+            "name": "Login (admin)",
+            "url": "{{baseUrl}}/api/auth/login",
+            "method": "POST",
+            "sortNum": 30000,
+            "created": "2026-11-28T05:54:07.608Z",
+            "modified": "2026-11-28T05:54:07.608Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"email\": \"admin@example.com\",",
+                    "  \"password\": \"GANTI_DENGAN_PASSWORD_ADMIN\"",
+                    "}"
+                ]
+            }
+        },
+        {
+            "_id": "18dbdd5a-e512-46b6-bfe8-8580f85e0112",
+            "colId": "cc2feca8-4c3f-437e-833e-8f6931b026d9",
+            "containerId": "9d68170e-afcf-45d1-b314-1c7b87ac2533",
+            "name": "Me",
+            "url": "{{baseUrl}}/api/auth/me",
+            "method": "GET",
+            "sortNum": 40000,
+            "created": "2026-11-28T05:54:07.609Z",
+            "modified": "2026-11-28T05:54:07.609Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "234c0982-1402-4936-9360-16a2c3f270ab",
+            "colId": "cc2feca8-4c3f-437e-833e-8f6931b026d9",
+            "containerId": "36504ccb-8246-466d-8e26-5cce66d832f4",
+            "name": "List",
+            "url": "{{baseUrl}}/api/anime?page=1&limit=10",
+            "method": "GET",
+            "sortNum": 50000,
+            "created": "2026-11-28T05:54:07.610Z",
+            "modified": "2026-11-28T05:54:07.610Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "page",
+                    "value": "1"
+                },
+                {
+                    "name": "limit",
+                    "value": "10"
+                }
+            ]
+        },
+        {
+            "_id": "53ccb0ba-428a-44ed-93c6-5268955370bd",
+            "colId": "cc2feca8-4c3f-437e-833e-8f6931b026d9",
+            "containerId": "36504ccb-8246-466d-8e26-5cce66d832f4",
+            "name": "List (filter + search)",
+            "url": "{{baseUrl}}/api/anime?genre=Fantasy&status=finished&search=fri",
+            "method": "GET",
+            "sortNum": 60000,
+            "created": "2026-11-28T05:54:07.611Z",
+            "modified": "2026-11-28T05:54:07.611Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "genre",
+                    "value": "Fantasy"
+                },
+                {
+                    "name": "status",
+                    "value": "finished"
+                },
+                {
+                    "name": "search",
+                    "value": "fri"
+                }
+            ]
+        },
+        {
+            "_id": "e21328d7-dc95-4cfc-98ee-335e07577fec",
+            "colId": "cc2feca8-4c3f-437e-833e-8f6931b026d9",
+            "containerId": "36504ccb-8246-466d-8e26-5cce66d832f4",
+            "name": "Detail",
+            "url": "{{baseUrl}}/api/anime/{{animeId}}",
+            "method": "GET",
+            "sortNum": 70000,
+            "created": "2026-11-28T05:54:07.612Z",
+            "modified": "2026-11-28T05:54:07.612Z",
+            "headers": []
+        },
+        {
+            "_id": "3b82b956-73a2-4358-b09a-f9c4ea0a923a",
+            "colId": "cc2feca8-4c3f-437e-833e-8f6931b026d9",
+            "containerId": "36504ccb-8246-466d-8e26-5cce66d832f4",
+            "name": "Create (admin)",
+            "url": "{{baseUrl}}/api/anime",
+            "method": "POST",
+            "sortNum": 80000,
+            "created": "2026-11-28T05:54:07.613Z",
+            "modified": "2026-11-28T05:54:07.613Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"title\": \"Frieren: Beyond Journey's End\",",
+                    "  \"synopsis\": \"Elf penyihir Frieren merenungi makna perjalanan setelah petualangan berakhir.\",",
+                    "  \"genres\": [",
+                    "    \"Fantasy\",",
+                    "    \"Adventure\"",
+                    "  ],",
+                    "  \"source\": [",
+                    "    \"Manga\"",
+                    "  ],",
+                    "  \"episodes\": 28,",
+                    "  \"status\": \"finished\",",
+                    "  \"releaseYear\": 2023,",
+                    "  \"studio\": \"Madhouse\"",
+                    "}"
+                ]
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "ade473b9-a8de-4759-9c5f-b54b67ed53f9",
+            "colId": "cc2feca8-4c3f-437e-833e-8f6931b026d9",
+            "containerId": "36504ccb-8246-466d-8e26-5cce66d832f4",
+            "name": "Update (admin)",
+            "url": "{{baseUrl}}/api/anime/{{animeId}}",
+            "method": "PUT",
+            "sortNum": 90000,
+            "created": "2026-11-28T05:54:07.614Z",
+            "modified": "2026-11-28T05:54:07.614Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"title\": \"Frieren: Beyond Journey's End\",",
+                    "  \"synopsis\": \"Elf penyihir Frieren merenungi makna perjalanan setelah petualangan berakhir.\",",
+                    "  \"genres\": [",
+                    "    \"Fantasy\",",
+                    "    \"Adventure\"",
+                    "  ],",
+                    "  \"source\": [",
+                    "    \"Manga\"",
+                    "  ],",
+                    "  \"episodes\": 30,",
+                    "  \"status\": \"finished\",",
+                    "  \"releaseYear\": 2023,",
+                    "  \"studio\": \"Madhouse\"",
+                    "}"
+                ]
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "f08df3ad-875d-4e1e-8415-00a5dd60bc7c",
+            "colId": "cc2feca8-4c3f-437e-833e-8f6931b026d9",
+            "containerId": "36504ccb-8246-466d-8e26-5cce66d832f4",
+            "name": "Delete (admin)",
+            "url": "{{baseUrl}}/api/anime/{{animeId}}",
+            "method": "DELETE",
+            "sortNum": 100000,
+            "created": "2026-11-28T05:54:07.615Z",
+            "modified": "2026-11-28T05:54:07.615Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "e7845dd3-e4e1-47d9-bfde-0f3e509bf518",
+            "colId": "cc2feca8-4c3f-437e-833e-8f6931b026d9",
+            "containerId": "3884db6b-d4d7-44c2-8f39-1d8e8cfa1cf7",
+            "name": "Create Anime(token user)",
+            "url": "http://localhost:3000/api/anime",
+            "method": "POST",
+            "sortNum": 110000,
+            "created": "2026-11-28T05:54:07.616Z",
+            "modified": "2026-11-28T05:54:07.616Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "    \"title\": \"91 Days\",",
+                    "    \"synopsis\": \"Kisah balas dendam seorang pria di tengah perang mafia era Prohibition di Amerika Serikat.\",",
+                    "    \"genres\": [\"Action\", \"Drama\", \"Thriller\"],",
+                    "    \"source\": [\"Original\"],",
+                    "    \"episodes\": 12,",
+                    "    \"status\": \"finished\",",
+                    "    \"releaseYear\": 2016,",
+                    "    \"studio\": \"Shuka\"",
+                    "  }"
+                ]
+            }
+        },
+        {
+            "_id": "7ed81987-6393-4803-95a3-ee6e7ef59309",
+            "colId": "cc2feca8-4c3f-437e-833e-8f6931b026d9",
+            "containerId": "3884db6b-d4d7-44c2-8f39-1d8e8cfa1cf7",
+            "name": "Create Judul Kembar",
+            "url": "http://localhost:3000/api/anime",
+            "method": "POST",
+            "sortNum": 120000,
+            "created": "2026-11-28T05:54:07.617Z",
+            "modified": "2026-11-28T05:54:07.617Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "    \"title\": \"91 Days Season 1\",",
+                    "    \"synopsis\": \"Kisah balas dendam seorang pria di tengah perang mafia era Prohibition di Amerika Serikat.\",",
+                    "    \"genres\": [\"Action\", \"Drama\", \"Thriller\"],",
+                    "    \"source\": [\"Original\"],",
+                    "    \"episodes\": 12,",
+                    "    \"status\": \"finished\",",
+                    "    \"releaseYear\": 2016,",
+                    "    \"studio\": \"Shuka\"",
+                    "  }"
+                ]
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMDk4MTFiMGU0MWI0NzI0MjUyYmY5ZCIsInVzZXJuYW1lIjoiYWRtaW4iLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3OTU4NDIzNjQsImV4cCI6MTc5NTkyODc2NH0.0zIPv_LlMYHjs0E2U6yRMe6Z_xCst0FwqyYL8FMVptQ"
+            }
+        },
+        {
+            "_id": "21374f12-66fc-4ea3-ba0d-f2194ed4e406",
+            "colId": "cc2feca8-4c3f-437e-833e-8f6931b026d9",
+            "containerId": "3884db6b-d4d7-44c2-8f39-1d8e8cfa1cf7",
+            "name": "Create Anime(Tanpa Token) Copy",
+            "url": "http://localhost:3000/api/anime",
+            "method": "POST",
+            "sortNum": 130000,
+            "created": "2026-11-28T05:54:07.618Z",
+            "modified": "2026-11-28T05:54:07.618Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "    \"title\": \"91 Days\",",
+                    "    \"synopsis\": \"Kisah balas dendam seorang pria di tengah perang mafia era Prohibition di Amerika Serikat.\",",
+                    "    \"genres\": [\"Action\", \"Drama\", \"Thriller\"],",
+                    "    \"source\": [\"Original\"],",
+                    "    \"episodes\": 12,",
+                    "    \"status\": \"finished\",",
+                    "    \"releaseYear\": 2016,",
+                    "    \"studio\": \"Shuka\"",
+                    "  }"
+                ]
+            }
+        }
+    ],
+    "settings": {
+        "docs": [
+            "Jalankan request Login terlebih dulu; token tersimpan otomatis ke variabel {{token}}. Untuk endpoint admin, login memakai akun admin dari `npm run seed`. Ganti nilai variabel baseUrl untuk menguji versi deployment."
+        ]
+    },
+    "ref": "0UWWKL77pPlL5rOJAmf_IxgufNX9Yyj2qjvYswLzIYAvDmvKQqJI2tuFAgZSzDWJoA2MlRmxjumIHVDj-R-pgQ"
+}
