@@ -80,14 +80,14 @@ Isi kolom **Hasil** dengan status yang benar-benar keluar saat pengujian (misal 
 Belum ada deployment publik. Aplikasi disiapkan agar siap di-deploy (script `start`, konfigurasi
 lewat environment variable, dan MongoDB Atlas); langkahnya ada di [README](../README.md#deployment).
 
-## Screenshot (opsional)
-
-Simpan di `docs/images/` lalu tampilkan di sini, contoh:
-
-```markdown
+## Screenshot 
+### Login
 ![Login berhasil](/docs/images/login.png)
+### Profile
 ![Profile](/docs/images/profile.png)
-![List anime](/docs/images/list.png)
-![Create anime](/docs/images/create.png)
-![Delete anime](/docs/images/delete.png)
-```
+### List anime
+![List anime](/docs/images/listAnime.png)
+### Create anime
+![Create anime](/docs/images/createAnime.png)
+### Delete anime
+![Delete anime](/docs/images/deleteAnime.png)
